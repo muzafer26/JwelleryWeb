@@ -3,3 +3,4 @@ dist
 .vite
 *.local
 copy-assets.js
+.env
