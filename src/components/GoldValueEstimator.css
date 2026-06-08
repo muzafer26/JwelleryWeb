@@ -1,0 +1,126 @@
+.est__card {
+  margin-top: 48px;
+  padding: 40px;
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  max-width: 640px;
+}
+
+.est__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.est__field { display: flex; flex-direction: column; gap: 10px; }
+.est__label {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* Karat Buttons */
+.est__karats { display: flex; gap: 8px; }
+.est__karat {
+  flex: 1;
+  padding: 12px 8px;
+  background: var(--bg-section);
+  border: 1px solid var(--border-light);
+  color: var(--text-body);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.est__karat span {
+  font-size: 0.65rem;
+  color: var(--text-light);
+  font-weight: 400;
+}
+.est__karat:hover {
+  border-color: var(--gold);
+}
+.est__karat--active {
+  background: var(--bg-dark);
+  border-color: var(--bg-dark);
+  color: #ffffff;
+}
+.est__karat--active span { color: rgba(255,255,255,0.7); }
+
+/* Weight Input */
+.est__input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--bg-section);
+  border: 1px solid var(--border-light);
+  transition: border-color 0.3s;
+}
+.est__input-wrap:focus-within { border-color: var(--gold); }
+.est__input-wrap svg { color: var(--text-light); flex-shrink: 0; }
+.est__input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-dark);
+  font-size: 1.1rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-body);
+}
+.est__input::placeholder { color: var(--text-lighter); }
+.est__unit {
+  color: var(--text-light);
+  font-size: 0.85rem;
+  font-weight: 500;
+  font-family: var(--font-sans);
+}
+
+/* Result */
+.est__result {
+  padding: 28px;
+  background: var(--bg-dark);
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+.est__result-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 0.82rem;
+  font-family: var(--font-sans);
+  color: rgba(255,255,255,0.6);
+}
+.est__live-badge {
+  color: #2ecc71;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  animation: glow-pulse 2s ease-in-out infinite;
+}
+.est__value {
+  font-size: 2.4rem;
+  font-family: var(--font-heading);
+  font-weight: 400;
+  color: var(--gold-light);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .est__card { padding: 24px 20px; }
+  .est__row { grid-template-columns: 1fr; gap: 20px; }
+  .est__value { font-size: 1.8rem; }
+}

@@ -1,0 +1,92 @@
+.biz__bg {
+  background: var(--bg-section);
+  padding: var(--section-pad-y) 0;
+}
+.biz__container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--section-pad-x);
+}
+.biz__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* Overlapping Image Stack — Woodmart collage style */
+.biz__image-stack {
+  position: relative;
+  padding-bottom: 20px;
+  padding-right: 20px;
+}
+.biz__img-main {
+  width: 85%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+.biz__img-overlap {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 55%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  z-index: 2;
+  border: 6px solid var(--bg-section);
+  box-shadow: var(--shadow-md);
+}
+
+/* Text */
+.biz__desc {
+  font-size: 0.95rem;
+  color: var(--text-body);
+  line-height: 1.85;
+  margin-bottom: 24px;
+}
+
+/* Feature list with gold diamond bullets */
+.biz__features {
+  list-style: none;
+  margin-bottom: 24px;
+}
+.biz__features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  font-weight: 400;
+}
+
+.biz__rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+.biz__stars { display: flex; gap: 2px; }
+.biz__rating-text {
+  font-size: 0.82rem;
+  color: var(--text-light);
+  font-family: var(--font-sans);
+}
+
+.biz__actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .biz__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .biz__image-block { order: -1; }
+  .biz__image-stack { max-width: 400px; margin: 0 auto; }
+  .biz__actions { flex-wrap: wrap; }
+}
