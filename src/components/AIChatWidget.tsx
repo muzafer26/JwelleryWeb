@@ -6,7 +6,7 @@ import './AIChatWidget.css';
 
 interface Msg { role: 'user' | 'bot'; text: string; }
 
-const QUICK_CHIPS = ['Gold Rate', 'Store Hours', 'Gold Scheme', 'Making Charges', 'Directions'];
+const QUICK_CHIPS = ['Gold Rate', 'Store Hours', 'Making Charges', 'Collections', 'Directions'];
 
 export default function AIChatWidget() {
   const [open, setOpen] = useState(false);

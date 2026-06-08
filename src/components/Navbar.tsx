@@ -6,7 +6,6 @@ import './Navbar.css';
 
 const NAV_LINKS = [
   { label: 'Collections', href: '#collections' },
-  { label: 'Gold Scheme', href: '#gold-scheme' },
   { label: 'Estimator', href: '#estimator' },
   { label: 'Reviews', href: '#reviews' },
   { label: 'Contact', href: '#contact' },

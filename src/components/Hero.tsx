@@ -29,7 +29,7 @@ export default function Hero() {
         <motion.div className="hero__actions" initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 1.1 }}>
           <a href="#collections" className="hero__btn-primary">Shop Now</a>
-          <a href="#gold-scheme" className="hero__btn-secondary">View More</a>
+          <a href="#contact" className="hero__btn-secondary">Contact Us</a>
         </motion.div>
       </div>
 

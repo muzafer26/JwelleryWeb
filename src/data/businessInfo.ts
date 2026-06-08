@@ -23,10 +23,10 @@ export const BUSINESS = {
 };
 
 export const GOLD_RATES = {
-  gold24k: 7850,
-  gold22k: 7190,
-  gold18k: 5875,
-  silver999: 98,
+  gold24k: 15272,
+  gold22k: 13999,
+  gold18k: 11518,
+  silver999: 257,
   lastUpdated: '2026-06-08',
 };
 
