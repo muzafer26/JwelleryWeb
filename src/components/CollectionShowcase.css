@@ -13,7 +13,6 @@
 }
 .collections__header .divider { justify-content: center; }
 
-/* Asymmetric grid: large card left, 2 stacked right */
 .collections__grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr;
@@ -21,24 +20,22 @@
   gap: 20px;
 }
 
-/* Product Card */
 .col-card {
-  background: var(--bg-card);
+  background: var(--bg-dark-mid);
   transition: all 0.5s var(--ease-out);
   position: relative;
 }
 .col-card:first-child { grid-row: 1 / 3; }
 .col-card:hover {
   transform: translateY(-6px);
-  box-shadow: var(--shadow-xl);
+  box-shadow: var(--shadow-xl), 0 0 20px rgba(184, 134, 11, 0.1);
 }
 
-/* Image */
 .col-card__image-wrap {
   position: relative;
   width: 100%;
   overflow: hidden;
-  background: #0a0a0a;
+  background: var(--bg-dark);
 }
 .col-card:first-child .col-card__image-wrap { aspect-ratio: 3 / 4; }
 .col-card:not(:first-child) .col-card__image-wrap { aspect-ratio: 4 / 3; }
@@ -54,11 +51,10 @@
   filter: brightness(1) saturate(1);
 }
 
-/* Hover overlay */
 .col-card__overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(160deg, rgba(0,0,0,0.55), rgba(0,0,0,0.75));
+  background: linear-gradient(160deg, rgba(42, 31, 20, 0.5), rgba(42, 31, 20, 0.7));
   border: 1px solid var(--border-gold);
   display: flex;
   align-items: center;
@@ -81,15 +77,12 @@
 }
 .col-card__cta:hover { background: var(--gold-dark); color: #ffffff; }
 
-/* Body */
-.col-card__body {
-  padding: 24px 22px 28px;
-}
+.col-card__body { padding: 24px 22px 28px; }
 .col-card__category {
   display: inline-block;
   font-family: var(--font-sans);
   font-size: 0.6rem;
-  color: var(--gold);
+  color: var(--gold-light);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 600;
@@ -98,7 +91,7 @@
 .col-card__title {
   font-family: var(--font-heading);
   font-size: 1.1rem;
-  color: var(--text-cream);
+  color: var(--bg-light);
   letter-spacing: 0.05em;
   margin-bottom: 12px;
 }
@@ -116,13 +109,13 @@
   font-family: var(--font-sans);
   font-size: 0.68rem;
   font-weight: 600;
-  color: var(--gold);
+  color: var(--gold-light);
   text-transform: uppercase;
   letter-spacing: 0.12em;
   text-decoration: none;
   transition: all 0.3s var(--ease-out);
 }
-.col-card__link:hover { gap: 14px; color: var(--gold-light); }
+.col-card__link:hover { gap: 14px; color: var(--gold-lighter); }
 
 @media (max-width: 900px) {
   .collections__grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }

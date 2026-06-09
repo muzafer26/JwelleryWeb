@@ -62,8 +62,8 @@ export default function BusinessInfo() {
               <div className="biz__rating">
                 <div className="biz__stars">
                   {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} size={14} fill={i < Math.floor(BUSINESS.rating) ? '#c9975a' : 'none'}
-                      color="#c9975a" strokeWidth={1.5} />
+                    <Star key={i} size={14} fill={i < Math.floor(BUSINESS.rating) ? '#b8860b' : 'none'}
+                      color="#b8860b" strokeWidth={1.5} />
                   ))}
                 </div>
                 <span className="biz__rating-text">

@@ -9,10 +9,10 @@
 }
 
 .navbar--scrolled {
-  background: rgba(14, 14, 14, 0.92);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  box-shadow: 0 1px 0 var(--border-gold-subtle), 0 4px 32px rgba(0,0,0,0.4);
+  background: rgba(250, 247, 242, 0.94);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 1px 0 var(--border-light), 0 4px 24px rgba(42, 31, 20, 0.08);
 }
 
 .navbar__inner {
@@ -47,11 +47,11 @@
   font-size: 0.58rem;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-lighter);
   font-weight: 500;
 }
-.navbar--scrolled .navbar__logo-name { color: var(--text-cream); }
-.navbar--scrolled .navbar__logo-sub { color: var(--gold-light); }
+.navbar--scrolled .navbar__logo-name { color: var(--text-dark); }
+.navbar--scrolled .navbar__logo-sub { color: var(--gold); }
 
 /* Desktop Links */
 .navbar__links {
@@ -61,7 +61,7 @@
 }
 .navbar__link {
   padding: 8px 18px;
-  color: rgba(255,255,255,0.75);
+  color: rgba(255,255,255,0.8);
   font-family: var(--font-sans);
   font-size: 0.7rem;
   font-weight: 500;
@@ -78,14 +78,14 @@
   left: 18px;
   right: 18px;
   height: 1px;
-  background: var(--gold);
+  background: var(--gold-light);
   transform: scaleX(0);
   transition: transform 0.3s var(--ease-out);
 }
-.navbar__link:hover { color: var(--gold-light); }
+.navbar__link:hover { color: var(--gold-lighter); }
 .navbar__link:hover::after { transform: scaleX(1); }
-.navbar--scrolled .navbar__link { color: var(--text-cream-muted); }
-.navbar--scrolled .navbar__link:hover { color: var(--gold-light); }
+.navbar--scrolled .navbar__link { color: var(--text-body); }
+.navbar--scrolled .navbar__link:hover { color: var(--gold); }
 
 /* Right side */
 .navbar__right { display: flex; align-items: center; }
@@ -94,22 +94,22 @@
   align-items: center;
   gap: 7px;
   padding: 9px 20px;
-  color: rgba(255,255,255,0.8);
+  color: rgba(255,255,255,0.85);
   font-family: var(--font-sans);
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-decoration: none;
   transition: all 0.3s;
-  border: 1px solid var(--border-gold-subtle);
+  border: 1px solid rgba(255,255,255,0.25);
 }
 .navbar__phone:hover {
-  color: var(--gold-light);
-  border-color: var(--border-gold);
-  background: var(--gold-hover);
+  color: var(--gold-lighter);
+  border-color: var(--gold-light);
+  background: rgba(184, 134, 11, 0.15);
 }
-.navbar--scrolled .navbar__phone { color: var(--text-cream-muted); }
-.navbar--scrolled .navbar__phone:hover { color: var(--gold-light); }
+.navbar--scrolled .navbar__phone { color: var(--text-dark); border-color: var(--border-medium); }
+.navbar--scrolled .navbar__phone:hover { color: var(--gold); border-color: var(--gold); }
 
 /* Toggle */
 .navbar__toggle {
@@ -118,37 +118,37 @@
   padding: 8px;
   transition: color 0.3s;
 }
-.navbar--scrolled .navbar__toggle { color: var(--text-cream); }
-.navbar__toggle:hover { color: var(--gold-light); }
+.navbar--scrolled .navbar__toggle { color: var(--text-dark); }
+.navbar__toggle:hover { color: var(--gold-lighter); }
 
 /* Mobile Menu */
 .navbar__mobile {
   overflow: hidden;
-  background: var(--bg-dark);
-  border-top: 1px solid var(--border-gold-subtle);
+  background: var(--bg-light);
+  border-top: 1px solid var(--border-light);
   padding: 8px 32px 24px;
-  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+  box-shadow: var(--shadow-lg);
 }
 .navbar__mobile-link {
   display: block;
   padding: 15px 0;
-  color: var(--text-cream-muted);
+  color: var(--text-dark);
   font-family: var(--font-sans);
   font-size: 0.78rem;
   font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   text-decoration: none;
-  border-bottom: 1px solid var(--border-dark);
+  border-bottom: 1px solid var(--border-light);
   transition: color 0.25s;
 }
-.navbar__mobile-link:hover { color: var(--gold-light); }
+.navbar__mobile-link:hover { color: var(--gold); }
 .navbar__mobile-phone {
   display: flex;
   align-items: center;
   gap: 9px;
   padding: 18px 0 4px;
-  color: var(--gold-light);
+  color: var(--gold);
   font-family: var(--font-sans);
   font-size: 0.82rem;
   font-weight: 500;

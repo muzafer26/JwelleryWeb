@@ -17,7 +17,7 @@ export default function ContactSection() {
           <motion.a href={`tel:${BUSINESS.phone}`} className="contact__card"
             initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.5 }}>
-            <Phone size={30} color="var(--gold-light)" />
+            <Phone size={30} color="#b8860b" />
             <h3>Call Us</h3>
             <p>{BUSINESS.phoneFormatted}</p>
           </motion.a>
@@ -32,14 +32,14 @@ export default function ContactSection() {
           <motion.div className="contact__card"
             initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.2 }}>
-            <MapPin size={30} color="var(--gold-light)" />
+            <MapPin size={30} color="#b8860b" />
             <h3>Visit Us</h3>
             <p>{BUSINESS.address}</p>
           </motion.div>
           <motion.div className="contact__card"
             initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.3 }}>
-            <Clock size={30} color="var(--gold-light)" />
+            <Clock size={30} color="#b8860b" />
             <h3>Store Hours</h3>
             <p>Tue – Sun: 9:30 AM – 10:00 PM<br /><span style={{ color: '#f87171' }}>Monday Closed</span></p>
           </motion.div>

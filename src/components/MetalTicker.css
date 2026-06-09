@@ -1,7 +1,7 @@
 .ticker {
-  background: var(--bg-dark);
-  border-top: 1px solid var(--border-gold-subtle);
-  border-bottom: 1px solid var(--border-gold-subtle);
+  background: var(--bg-cream);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
   overflow: hidden;
   white-space: nowrap;
   padding: 18px 0;
@@ -19,11 +19,11 @@
 }
 .ticker::before {
   left: 0;
-  background: linear-gradient(to right, var(--bg-dark), transparent);
+  background: linear-gradient(to right, var(--bg-cream), transparent);
 }
 .ticker::after {
   right: 0;
-  background: linear-gradient(to left, var(--bg-dark), transparent);
+  background: linear-gradient(to left, var(--bg-cream), transparent);
 }
 
 .ticker__track {
@@ -41,24 +41,24 @@
   font-family: var(--font-sans);
 }
 .ticker__label {
-  color: rgba(240, 236, 230, 0.4);
+  color: var(--text-light);
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   font-size: 0.6rem;
 }
 .ticker__value {
-  color: var(--gold-light);
+  color: var(--gold);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.02em;
 }
 .ticker__value--live {
-  color: #4ade80;
+  color: var(--maroon);
   font-size: 0.62rem;
   font-weight: 600;
 }
 .ticker__sep {
-  color: var(--border-gold-subtle);
+  color: var(--border-medium);
   font-size: 0.35rem;
 }

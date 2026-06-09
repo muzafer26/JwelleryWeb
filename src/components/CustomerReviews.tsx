@@ -21,7 +21,7 @@ export default function CustomerReviews() {
                 viewport={{ once: true }} transition={{ duration: 0.5, delay: i * 0.07 }}>
                 <div className="review-card__stars">
                   {Array.from({ length: 5 }).map((_, si) => (
-                    <Star key={si} size={14} fill={si < r.rating ? '#c9975a' : 'none'} color="#c9975a" strokeWidth={1.5} />
+                    <Star key={si} size={14} fill={si < r.rating ? '#b8860b' : 'none'} color="#b8860b" strokeWidth={1.5} />
                   ))}
                 </div>
                 <p className="review-card__text">"{r.text}"</p>

@@ -1,7 +1,7 @@
 .estimator__bg {
-  background: var(--bg-dark-mid);
+  background: var(--bg-light);
   padding: var(--section-pad-y) 0;
-  border-top: 1px solid var(--border-gold-subtle);
+  border-top: 1px solid var(--border-light);
 }
 .estimator__inner {
   max-width: var(--container);
@@ -12,9 +12,8 @@
 .est__card {
   margin-top: 52px;
   padding: 44px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border-gold);
-  backdrop-filter: blur(8px);
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
   max-width: 660px;
 }
 
@@ -34,14 +33,13 @@
   color: var(--gold);
 }
 
-/* Karat Buttons */
 .est__karats { display: flex; gap: 8px; }
 .est__karat {
   flex: 1;
   padding: 13px 8px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(201, 151, 90, 0.2);
-  color: var(--text-cream-muted);
+  background: var(--bg-light);
+  border: 1px solid var(--border-light);
+  color: var(--text-body);
   font-family: var(--font-sans);
   font-weight: 500;
   font-size: 0.85rem;
@@ -54,35 +52,33 @@
 }
 .est__karat span {
   font-size: 0.58rem;
-  color: rgba(240, 236, 230, 0.35);
+  color: var(--text-light);
   font-weight: 400;
 }
 .est__karat:hover {
   border-color: var(--gold);
-  background: rgba(201, 151, 90, 0.08);
-  color: var(--gold-light);
+  background: var(--gold-muted);
 }
 .est__karat--active {
   background: var(--gold);
   border-color: var(--gold);
   color: #ffffff;
-  box-shadow: 0 0 20px rgba(201, 151, 90, 0.25);
+  box-shadow: 0 0 16px rgba(184, 134, 11, 0.2);
 }
 .est__karat--active span { color: rgba(255,255,255,0.7); }
 
-/* Weight Input */
 .est__input-wrap {
   display: flex;
   align-items: center;
   gap: 12px;
   padding: 13px 18px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(201, 151, 90, 0.2);
+  background: var(--bg-light);
+  border: 1px solid var(--border-light);
   transition: all 0.3s;
 }
 .est__input-wrap:focus-within {
   border-color: var(--gold);
-  box-shadow: 0 0 18px rgba(201, 151, 90, 0.15);
+  box-shadow: 0 0 12px rgba(184, 134, 11, 0.1);
 }
 .est__input-wrap svg { color: var(--gold-dark); flex-shrink: 0; }
 .est__input {
@@ -90,24 +86,23 @@
   background: transparent;
   border: none;
   outline: none;
-  color: var(--text-cream);
+  color: var(--text-dark);
   font-size: 1.15rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
   font-family: var(--font-body);
 }
-.est__input::placeholder { color: rgba(240, 236, 230, 0.2); }
+.est__input::placeholder { color: var(--text-lighter); }
 .est__unit {
-  color: var(--text-cream-muted);
+  color: var(--text-light);
   font-size: 0.85rem;
   font-weight: 500;
   font-family: var(--font-sans);
 }
 
-/* Result */
 .est__result {
   padding: 32px;
-  background: linear-gradient(135deg, rgba(201, 151, 90, 0.1), rgba(201, 151, 90, 0.04));
+  background: var(--bg-dark);
   border: 1px solid var(--border-gold);
   margin-bottom: 22px;
 }

@@ -29,10 +29,10 @@ export default function GoldValueEstimator() {
       <div className="estimator__inner">
         <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }} transition={{ duration: 0.7 }}>
-          <span className="section-label section-label--light">Quick Tool</span>
-          <h2 className="section-title section-title--light">Gold Value <span className="gold-text">Estimator</span></h2>
+          <span className="section-label">Quick Tool</span>
+          <h2 className="section-title">Gold Value <span className="gold-text">Estimator</span></h2>
           <div className="divider" />
-          <p className="section-subtitle section-subtitle--light">Select karat and enter weight to get an instant estimate based on today's rates.</p>
+          <p className="section-subtitle">Select karat and enter weight to get an instant estimate based on today's rates.</p>
         </motion.div>
 
         <motion.div className="est__card" initial={{ opacity: 0, y: 40 }}

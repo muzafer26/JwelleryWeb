@@ -1,50 +1,56 @@
 /* =============================================
-   NEW PRAKASH JEWELLERS — CINEMATIC LUXURY THEME
-   Dark, editorial, scroll-storytelling aesthetic
-   Inspired by WebGi Jewelry / Mancini & Co
+   NEW PRAKASH JEWELLERS — WARM LUXURY THEME
+   Ivory, cream, rich gold, deep maroon
+   Inspired by Tanishq / Malabar Gold / CaratLane
    ============================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Marcellus+SC&family=Inter:wght@300;400;500;600&display=swap');
 
 :root {
-  /* Backgrounds */
+  /* Backgrounds — warm ivory family */
   --bg-white: #ffffff;
-  --bg-light: #f5f1ec;
-  --bg-cream: #ede8e2;
-  --bg-section: #f9f7f5;
-  --bg-dark: #0e0e0e;
-  --bg-dark-mid: #161616;
-  --bg-dark-soft: #1e1e1e;
-  --bg-card: #1a1a1a;
-  --bg-glass: rgba(14, 14, 14, 0.72);
+  --bg-light: #faf7f2;
+  --bg-cream: #f3ede4;
+  --bg-warm: #ece4d8;
+  --bg-section: #f7f3ed;
+  --bg-dark: #2a1f14;
+  --bg-dark-mid: #3d2e1e;
+  --bg-dark-soft: #4a3828;
+  --bg-card: #fff8f0;
+  --bg-glass: rgba(250, 247, 242, 0.82);
 
-  /* Gold — rich, warm, cinematic */
-  --gold: #c9975a;
-  --gold-light: #ddb87a;
-  --gold-lighter: #edd4a8;
-  --gold-dark: #9c7040;
-  --gold-muted: rgba(201, 151, 90, 0.12);
-  --gold-glow: rgba(201, 151, 90, 0.25);
-  --gold-hover: rgba(201, 151, 90, 0.08);
-  --gold-border: rgba(201, 151, 90, 0.35);
+  /* Gold — rich, warm, Indian gold */
+  --gold: #b8860b;
+  --gold-light: #d4a437;
+  --gold-lighter: #e6c35c;
+  --gold-dark: #8b6508;
+  --gold-muted: rgba(184, 134, 11, 0.12);
+  --gold-glow: rgba(184, 134, 11, 0.25);
+  --gold-hover: rgba(184, 134, 11, 0.08);
+  --gold-border: rgba(184, 134, 11, 0.35);
+
+  /* Maroon — deep Indian accent */
+  --maroon: #6b1d2a;
+  --maroon-light: #8c2840;
+  --maroon-muted: rgba(107, 29, 42, 0.08);
 
   /* Text */
-  --text-dark: #1a1a1a;
-  --text-body: #5a5a5a;
-  --text-light: #999999;
-  --text-lighter: #bfbfbf;
+  --text-dark: #2a1f14;
+  --text-body: #6b5e50;
+  --text-light: #9e9183;
+  --text-lighter: #c4b9aa;
   --text-white: #ffffff;
-  --text-cream: #f0ece6;
-  --text-cream-muted: rgba(240, 236, 230, 0.65);
-  --text-heading: #1a1a1a;
+  --text-cream: #faf7f2;
+  --text-cream-muted: rgba(250, 247, 242, 0.7);
+  --text-heading: #2a1f14;
 
   /* Borders */
-  --border-light: #e6e1da;
-  --border-medium: #d0c9bc;
-  --border-gold: rgba(201, 151, 90, 0.4);
-  --border-gold-subtle: rgba(201, 151, 90, 0.18);
-  --border-dark: rgba(255, 255, 255, 0.08);
-  --border-dark-mid: rgba(255, 255, 255, 0.05);
+  --border-light: #e8ddd0;
+  --border-medium: #d4c4ae;
+  --border-gold: rgba(184, 134, 11, 0.4);
+  --border-gold-subtle: rgba(184, 134, 11, 0.2);
+  --border-dark: rgba(42, 31, 20, 0.1);
+  --border-dark-mid: rgba(42, 31, 20, 0.06);
 
   /* Typography */
   --font-heading: 'Marcellus SC', 'Georgia', serif;
@@ -64,14 +70,14 @@
   --radius-full: 9999px;
 
   /* Shadows */
-  --shadow-xs: 0 1px 4px rgba(0,0,0,0.06);
-  --shadow-sm: 0 2px 12px rgba(0,0,0,0.08);
-  --shadow-md: 0 6px 28px rgba(0,0,0,0.14);
-  --shadow-lg: 0 16px 48px rgba(0,0,0,0.18);
-  --shadow-xl: 0 24px 64px rgba(0,0,0,0.24);
-  --shadow-card: 0 4px 20px rgba(0,0,0,0.06);
-  --shadow-gold: 0 0 28px rgba(201, 151, 90, 0.2);
-  --shadow-gold-lg: 0 0 56px rgba(201, 151, 90, 0.3);
+  --shadow-xs: 0 1px 4px rgba(42, 31, 20, 0.06);
+  --shadow-sm: 0 2px 12px rgba(42, 31, 20, 0.08);
+  --shadow-md: 0 6px 28px rgba(42, 31, 20, 0.1);
+  --shadow-lg: 0 16px 48px rgba(42, 31, 20, 0.12);
+  --shadow-xl: 0 24px 64px rgba(42, 31, 20, 0.16);
+  --shadow-card: 0 4px 20px rgba(42, 31, 20, 0.06);
+  --shadow-gold: 0 0 28px rgba(184, 134, 11, 0.15);
+  --shadow-gold-lg: 0 0 56px rgba(184, 134, 11, 0.2);
 
   /* Easing */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -85,13 +91,13 @@
 html {
   scroll-behavior: smooth;
   scrollbar-width: thin;
-  scrollbar-color: var(--gold) #111;
+  scrollbar-color: var(--gold) var(--bg-cream);
   font-size: 16px;
 }
 
 body {
   font-family: var(--font-body);
-  background: var(--bg-dark);
+  background: var(--bg-white);
   color: var(--text-body);
   line-height: 1.7;
   overflow-x: hidden;
@@ -100,10 +106,10 @@ body {
 }
 
 /* Scrollbar */
-::-webkit-scrollbar { width: 5px; }
-::-webkit-scrollbar-track { background: #111; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-cream); }
 ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: var(--gold-light); }
+::-webkit-scrollbar-thumb:hover { background: var(--gold-dark); }
 
 /* Base */
 img { max-width: 100%; display: block; }
@@ -160,7 +166,7 @@ h3 { font-size: clamp(1.05rem, 2vw, 1.3rem); }
   line-height: 1.85;
 }
 
-/* Light variants for dark sections */
+/* Dark section variants */
 .section-label--light { color: var(--gold-light); }
 .section-title--light { color: var(--text-cream); }
 .section-subtitle--light { color: var(--text-cream-muted); }
@@ -218,7 +224,7 @@ h3 { font-size: clamp(1.05rem, 2vw, 1.3rem); }
   transition: transform 0.35s var(--ease-out);
   transform-origin: left;
 }
-.btn-dark:hover { background: #222; color: var(--text-white); }
+.btn-dark:hover { background: var(--bg-dark-mid); color: var(--text-white); }
 .btn-dark:hover::after { transform: scaleX(1); }
 
 .btn-outline {
@@ -239,9 +245,9 @@ h3 { font-size: clamp(1.05rem, 2vw, 1.3rem); }
   cursor: pointer;
 }
 .btn-outline:hover {
-  background: var(--text-dark);
+  background: var(--bg-dark);
   color: var(--text-white);
-  border-color: var(--text-dark);
+  border-color: var(--bg-dark);
 }
 
 .btn-gold {
@@ -309,6 +315,6 @@ h3 { font-size: clamp(1.05rem, 2vw, 1.3rem); }
    SELECTION
    ============================================= */
 ::selection {
-  background: rgba(201, 151, 90, 0.22);
-  color: var(--text-cream);
+  background: rgba(184, 134, 11, 0.18);
+  color: var(--text-dark);
 }

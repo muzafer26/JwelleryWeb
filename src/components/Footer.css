@@ -76,7 +76,7 @@
   max-width: var(--container);
   margin: 44px auto 0;
   padding-top: 24px;
-  border-top: 1px solid var(--border-dark);
+  border-top: 1px solid rgba(250, 247, 242, 0.06);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -86,13 +86,13 @@
 .footer__legal {
   font-family: var(--font-sans);
   font-size: 0.66rem;
-  color: rgba(201, 151, 90, 0.35);
+  color: rgba(184, 134, 11, 0.35);
   line-height: 1.6;
 }
 .footer__badge {
   font-family: var(--font-sans);
   font-size: 0.66rem;
-  color: rgba(240, 236, 230, 0.25);
+  color: rgba(250, 247, 242, 0.25);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
