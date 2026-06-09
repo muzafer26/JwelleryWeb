@@ -5,6 +5,7 @@ import Hero from './components/Hero';
 import BusinessInfo from './components/BusinessInfo';
 import CollectionShowcase from './components/CollectionShowcase';
 
+import GoldSchemeCalculator from './components/GoldSchemeCalculator';
 import GoldValueEstimator from './components/GoldValueEstimator';
 import CustomerReviews from './components/CustomerReviews';
 import MapSection from './components/MapSection';
@@ -21,7 +22,7 @@ export default function App() {
       <MetalTicker />
       <BusinessInfo />
       <CollectionShowcase />
-
+      <GoldSchemeCalculator />
       <GoldValueEstimator />
       <CustomerReviews />
       <MapSection />

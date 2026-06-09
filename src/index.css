@@ -1,7 +1,7 @@
 /* =============================================
-   NEW PRAKASH JEWELLERS — WOODMART LUXURY THEME
-   Light, elegant, minimalist jewellery aesthetic
-   Inspired by Woodmart Jewellery Demo
+   NEW PRAKASH JEWELLERS — CINEMATIC LUXURY THEME
+   Dark, editorial, scroll-storytelling aesthetic
+   Inspired by WebGi Jewelry / Mancini & Co
    ============================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Marcellus+SC&family=Inter:wght@300;400;500;600&display=swap');
@@ -9,31 +9,42 @@
 :root {
   /* Backgrounds */
   --bg-white: #ffffff;
-  --bg-light: #f9f8f6;
-  --bg-cream: #f4f1ed;
-  --bg-section: #f7f6f4;
-  --bg-dark: #242424;
-  --bg-dark-soft: #2c2c2c;
+  --bg-light: #f5f1ec;
+  --bg-cream: #ede8e2;
+  --bg-section: #f9f7f5;
+  --bg-dark: #0e0e0e;
+  --bg-dark-mid: #161616;
+  --bg-dark-soft: #1e1e1e;
+  --bg-card: #1a1a1a;
+  --bg-glass: rgba(14, 14, 14, 0.72);
 
-  /* Gold Accent */
-  --gold: #c3935b;
-  --gold-light: #d4a96f;
-  --gold-dark: #a67a45;
-  --gold-muted: rgba(195, 147, 91, 0.12);
-  --gold-hover: rgba(195, 147, 91, 0.08);
+  /* Gold — rich, warm, cinematic */
+  --gold: #c9975a;
+  --gold-light: #ddb87a;
+  --gold-lighter: #edd4a8;
+  --gold-dark: #9c7040;
+  --gold-muted: rgba(201, 151, 90, 0.12);
+  --gold-glow: rgba(201, 151, 90, 0.25);
+  --gold-hover: rgba(201, 151, 90, 0.08);
+  --gold-border: rgba(201, 151, 90, 0.35);
 
   /* Text */
-  --text-dark: #242424;
-  --text-body: #767676;
+  --text-dark: #1a1a1a;
+  --text-body: #5a5a5a;
   --text-light: #999999;
-  --text-lighter: #b5b5b5;
+  --text-lighter: #bfbfbf;
   --text-white: #ffffff;
-  --text-heading: #242424;
+  --text-cream: #f0ece6;
+  --text-cream-muted: rgba(240, 236, 230, 0.65);
+  --text-heading: #1a1a1a;
 
   /* Borders */
-  --border-light: #e8e8e8;
-  --border-medium: #d5d5d5;
-  --border-gold: rgba(195, 147, 91, 0.3);
+  --border-light: #e6e1da;
+  --border-medium: #d0c9bc;
+  --border-gold: rgba(201, 151, 90, 0.4);
+  --border-gold-subtle: rgba(201, 151, 90, 0.18);
+  --border-dark: rgba(255, 255, 255, 0.08);
+  --border-dark-mid: rgba(255, 255, 255, 0.05);
 
   /* Typography */
   --font-heading: 'Marcellus SC', 'Georgia', serif;
@@ -41,26 +52,31 @@
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
 
   /* Spacing */
-  --section-pad-y: clamp(60px, 8vw, 100px);
-  --section-pad-x: clamp(16px, 4vw, 24px);
+  --section-pad-y: clamp(72px, 10vw, 120px);
+  --section-pad-x: clamp(16px, 5vw, 32px);
   --container: 1200px;
 
-  /* Radius — Woodmart uses sharp edges */
+  /* Radius */
   --radius-none: 0px;
-  --radius-sm: 2px;
-  --radius-md: 4px;
-  --radius-lg: 8px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
   --radius-full: 9999px;
 
   /* Shadows */
-  --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
-  --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
-  --shadow-lg: 0 8px 40px rgba(0,0,0,0.1);
-  --shadow-card: 0 2px 12px rgba(0,0,0,0.04);
+  --shadow-xs: 0 1px 4px rgba(0,0,0,0.06);
+  --shadow-sm: 0 2px 12px rgba(0,0,0,0.08);
+  --shadow-md: 0 6px 28px rgba(0,0,0,0.14);
+  --shadow-lg: 0 16px 48px rgba(0,0,0,0.18);
+  --shadow-xl: 0 24px 64px rgba(0,0,0,0.24);
+  --shadow-card: 0 4px 20px rgba(0,0,0,0.06);
+  --shadow-gold: 0 0 28px rgba(201, 151, 90, 0.2);
+  --shadow-gold-lg: 0 0 56px rgba(201, 151, 90, 0.3);
 
   /* Easing */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 /* Reset */
@@ -69,13 +85,13 @@
 html {
   scroll-behavior: smooth;
   scrollbar-width: thin;
-  scrollbar-color: var(--gold) var(--bg-light);
+  scrollbar-color: var(--gold) #111;
   font-size: 16px;
 }
 
 body {
   font-family: var(--font-body);
-  background: var(--bg-white);
+  background: var(--bg-dark);
   color: var(--text-body);
   line-height: 1.7;
   overflow-x: hidden;
@@ -84,10 +100,10 @@ body {
 }
 
 /* Scrollbar */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: var(--bg-light); }
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #111; }
 ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: var(--gold-dark); }
+::-webkit-scrollbar-thumb:hover { background: var(--gold-light); }
 
 /* Base */
 img { max-width: 100%; display: block; }
@@ -95,19 +111,19 @@ a { color: var(--text-dark); text-decoration: none; transition: color 0.3s; }
 a:hover { color: var(--gold); }
 button { cursor: pointer; font-family: inherit; border: none; background: none; }
 
-/* Typography — Marcellus SC headings + Lora body */
+/* Typography */
 h1, h2, h3, h4, h5 {
   font-family: var(--font-heading);
   font-weight: 400;
-  line-height: 1.2;
-  letter-spacing: 0.05em;
+  line-height: 1.15;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--text-heading);
 }
 
-h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
-h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); }
-h3 { font-size: clamp(1rem, 2vw, 1.25rem); }
+h1 { font-size: clamp(2.2rem, 5.5vw, 3.6rem); }
+h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+h3 { font-size: clamp(1.05rem, 2vw, 1.3rem); }
 
 /* Section System */
 .section {
@@ -118,123 +134,137 @@ h3 { font-size: clamp(1rem, 2vw, 1.25rem); }
 }
 
 .section-label {
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  font-weight: 400;
-  font-style: italic;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
   color: var(--gold);
-  margin-bottom: 8px;
-  letter-spacing: 0.02em;
+  margin-bottom: 14px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  display: block;
 }
 
 .section-title {
   font-family: var(--font-heading);
-  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
   color: var(--text-heading);
-  margin-bottom: 16px;
+  margin-bottom: 20px;
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
 
 .section-subtitle {
-  font-size: 0.95rem;
+  font-size: 0.98rem;
   color: var(--text-body);
-  max-width: 520px;
-  line-height: 1.8;
-  font-weight: 400;
+  max-width: 540px;
+  line-height: 1.85;
 }
+
+/* Light variants for dark sections */
+.section-label--light { color: var(--gold-light); }
+.section-title--light { color: var(--text-cream); }
+.section-subtitle--light { color: var(--text-cream-muted); }
 
 /* Gold text */
-.gold-text {
-  color: var(--gold);
-}
+.gold-text { color: var(--gold); }
 
-/* Ornamental Divider — gold diamond */
+/* Ornamental Divider */
 .divider {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin: 16px 0 20px;
+  gap: 14px;
+  margin: 18px 0 24px;
 }
 .divider::before,
 .divider::after {
   content: '';
   height: 1px;
-  width: 40px;
+  flex: 1;
+  max-width: 48px;
   background: var(--gold);
   opacity: 0.4;
 }
-.divider::before { content: none; }
-.divider::after { flex: 0; }
 
 /* =============================================
-   BUTTONS — Sharp rectangular, Woodmart-style
+   BUTTONS
    ============================================= */
 
 .btn-dark {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 14px 36px;
+  gap: 9px;
+  padding: 15px 40px;
   background: var(--bg-dark);
   color: var(--text-white);
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: 0.78rem;
+  font-size: 0.73rem;
   border: none;
   border-radius: var(--radius-none);
   transition: all 0.35s var(--ease-out);
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   cursor: pointer;
+  position: relative;
+  overflow: hidden;
 }
-.btn-dark:hover {
+.btn-dark::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
   background: var(--gold);
-  color: var(--text-white);
+  transform: scaleX(0);
+  transition: transform 0.35s var(--ease-out);
+  transform-origin: left;
 }
+.btn-dark:hover { background: #222; color: var(--text-white); }
+.btn-dark:hover::after { transform: scaleX(1); }
 
 .btn-outline {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 13px 36px;
+  gap: 9px;
+  padding: 14px 40px;
   background: transparent;
   color: var(--text-dark);
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: 0.78rem;
-  border: 1.5px solid var(--text-dark);
+  font-size: 0.73rem;
+  border: 1.5px solid var(--border-medium);
   border-radius: var(--radius-none);
   transition: all 0.35s var(--ease-out);
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   cursor: pointer;
 }
 .btn-outline:hover {
   background: var(--text-dark);
   color: var(--text-white);
+  border-color: var(--text-dark);
 }
 
-/* Legacy support — btn-gold maps to btn-dark */
 .btn-gold {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 14px 36px;
-  background: var(--bg-dark);
+  gap: 9px;
+  padding: 15px 40px;
+  background: var(--gold);
   color: var(--text-white);
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: 0.78rem;
+  font-size: 0.73rem;
   border: none;
   border-radius: var(--radius-none);
   transition: all 0.35s var(--ease-out);
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
+  cursor: pointer;
 }
 .btn-gold:hover {
-  background: var(--gold);
+  background: var(--gold-dark);
   color: var(--text-white);
+  box-shadow: var(--shadow-gold);
 }
 
 /* =============================================
@@ -247,17 +277,17 @@ h3 { font-size: clamp(1rem, 2vw, 1.25rem); }
 }
 
 @keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(30px); }
+  from { opacity: 0; transform: translateY(32px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
 @keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
+  0%, 100% { transform: translateY(0) translateX(-50%); }
+  50% { transform: translateY(-8px) translateX(-50%); }
 }
 
 @keyframes glow-pulse {
-  0%, 100% { opacity: 0.6; }
+  0%, 100% { opacity: 0.5; }
   50% { opacity: 1; }
 }
 
@@ -266,21 +296,19 @@ h3 { font-size: clamp(1rem, 2vw, 1.25rem); }
    ============================================= */
 
 @media (max-width: 1024px) {
-  .section { padding: 60px 20px; }
+  .section { padding: 64px 24px; }
 }
-
 @media (max-width: 768px) {
-  .section { padding: 48px 16px; }
+  .section { padding: 52px 18px; }
 }
-
 @media (max-width: 480px) {
-  .section { padding: 40px 14px; }
+  .section { padding: 44px 16px; }
 }
 
 /* =============================================
    SELECTION
    ============================================= */
 ::selection {
-  background: rgba(195, 147, 91, 0.2);
-  color: var(--text-dark);
+  background: rgba(201, 151, 90, 0.22);
+  color: var(--text-cream);
 }

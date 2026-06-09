@@ -1,10 +1,10 @@
 .ticker {
-  background: var(--bg-section);
-  border-top: 1px solid var(--border-light);
-  border-bottom: 1px solid var(--border-light);
+  background: var(--bg-dark);
+  border-top: 1px solid var(--border-gold-subtle);
+  border-bottom: 1px solid var(--border-gold-subtle);
   overflow: hidden;
   white-space: nowrap;
-  padding: 14px 0;
+  padding: 18px 0;
   position: relative;
 }
 .ticker::before,
@@ -13,50 +13,52 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  width: 80px;
+  width: 100px;
   z-index: 2;
   pointer-events: none;
 }
 .ticker::before {
   left: 0;
-  background: linear-gradient(to right, var(--bg-section), transparent);
+  background: linear-gradient(to right, var(--bg-dark), transparent);
 }
 .ticker::after {
   right: 0;
-  background: linear-gradient(to left, var(--bg-section), transparent);
+  background: linear-gradient(to left, var(--bg-dark), transparent);
 }
 
 .ticker__track {
   display: inline-flex;
   gap: 0;
-  animation: marquee 45s linear infinite;
+  animation: marquee 52s linear infinite;
 }
 .ticker__item {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 0 24px;
-  font-size: 0.78rem;
+  gap: 10px;
+  padding: 0 30px;
+  font-size: 0.75rem;
   letter-spacing: 0.04em;
   font-family: var(--font-sans);
 }
 .ticker__label {
-  color: var(--text-light);
-  font-weight: 400;
+  color: rgba(240, 236, 230, 0.4);
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  font-size: 0.6rem;
 }
 .ticker__value {
-  color: var(--gold);
+  color: var(--gold-light);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
 }
 .ticker__value--live {
-  color: #2ecc71;
-  font-size: 0.7rem;
+  color: #4ade80;
+  font-size: 0.62rem;
+  font-weight: 600;
 }
 .ticker__sep {
-  color: var(--border-medium);
-  font-size: 0.5rem;
+  color: var(--border-gold-subtle);
+  font-size: 0.35rem;
 }

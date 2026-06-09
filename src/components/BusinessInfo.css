@@ -1,5 +1,5 @@
-.biz__bg {
-  background: var(--bg-section);
+.biz__wrap {
+  background: var(--bg-light);
   padding: var(--section-pad-y) 0;
 }
 .biz__container {
@@ -10,83 +10,132 @@
 .biz__grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 60px;
+  gap: 80px;
   align-items: center;
 }
 
-/* Overlapping Image Stack — Woodmart collage style */
+/* Image Stack */
 .biz__image-stack {
   position: relative;
-  padding-bottom: 20px;
-  padding-right: 20px;
+  padding-bottom: 36px;
+  padding-right: 36px;
 }
 .biz__img-main {
-  width: 85%;
+  width: 84%;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   position: relative;
   z-index: 1;
+  box-shadow: var(--shadow-xl);
 }
 .biz__img-overlap {
   position: absolute;
   bottom: 0;
   right: 0;
-  width: 55%;
+  width: 50%;
   aspect-ratio: 1;
   object-fit: cover;
   z-index: 2;
-  border: 6px solid var(--bg-section);
-  box-shadow: var(--shadow-md);
+  border: 5px solid var(--bg-light);
+  box-shadow: var(--shadow-lg);
+}
+.biz__img-bar {
+  position: absolute;
+  top: 28px;
+  left: -4px;
+  bottom: 60px;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  z-index: 3;
+}
+
+/* Stats row */
+.biz__stats {
+  display: flex;
+  gap: 0;
+  margin-bottom: 32px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-white);
+}
+.biz__stat {
+  flex: 1;
+  padding: 22px 20px;
+  text-align: center;
+  border-right: 1px solid var(--border-light);
+}
+.biz__stat:last-child { border-right: none; }
+.biz__stat-value {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.biz__stat-label {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-light);
+  font-weight: 500;
 }
 
 /* Text */
 .biz__desc {
-  font-size: 0.95rem;
+  font-size: 0.97rem;
   color: var(--text-body);
-  line-height: 1.85;
-  margin-bottom: 24px;
+  line-height: 1.9;
+  margin-bottom: 28px;
 }
 
-/* Feature list with gold diamond bullets */
+/* Feature list */
 .biz__features {
   list-style: none;
-  margin-bottom: 24px;
+  margin-bottom: 32px;
 }
 .biz__features li {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 8px 0;
+  gap: 14px;
+  padding: 10px 0;
   font-size: 0.9rem;
   color: var(--text-dark);
-  font-weight: 400;
+  border-bottom: 1px solid var(--border-light);
+}
+.biz__features li:last-child { border-bottom: none; }
+
+.biz__feature-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  transform: rotate(45deg);
+  flex-shrink: 0;
 }
 
 .biz__rating {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 28px;
+  gap: 12px;
+  padding: 14px 18px;
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-left: 3px solid var(--gold);
+  margin-bottom: 32px;
 }
-.biz__stars { display: flex; gap: 2px; }
+.biz__stars { display: flex; gap: 3px; }
 .biz__rating-text {
   font-size: 0.82rem;
   color: var(--text-light);
   font-family: var(--font-sans);
 }
 
-.biz__actions {
-  display: flex;
-  gap: 12px;
-}
+.biz__actions { display: flex; gap: 14px; }
 
-/* Responsive */
-@media (max-width: 768px) {
-  .biz__grid {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
+@media (max-width: 900px) {
+  .biz__grid { grid-template-columns: 1fr; gap: 48px; }
   .biz__image-block { order: -1; }
-  .biz__image-stack { max-width: 400px; margin: 0 auto; }
+  .biz__image-stack { max-width: 420px; margin: 0 auto; }
   .biz__actions { flex-wrap: wrap; }
 }
